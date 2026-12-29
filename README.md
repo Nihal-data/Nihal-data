@@ -1,3 +1,3 @@
-# 👋 Hi, I'm Mohammed Nihal
+                                                     # 👋 Hi, I'm Mohammed Nihal
 
-💡 Data Analyst | SQL | Python | Excel | Power BI | Tableau | Machine Learning
+                              💡 Data Analyst | SQL | Python | Excel | Power BI | Tableau | Machine Learning
