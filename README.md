@@ -74,8 +74,10 @@
 ## 📊 E-commerce Sales Analysis Dashboard
 
 ### Project Overview
+
 Analyzed an e-commerce sales dataset using Excel and Power Query to identify business insights and sales performance.
 ### Tools Used
+
 Microsoft Excel
 Power Query
 ###Key Features
