@@ -9,10 +9,11 @@
 - 💻 Working with Python, SQL, MySQL, Microsoft Excel, Power BI, and Tableau.
 - 📈 Created an E-commerce Sales Analysis Dashboard using Excel and Power Query.
 - 🔍 Interested in exploring data and generating meaningful insights.
+- 📫 Reach me: mhdnihalc@gmail.com
 
 # 🛠️ Technical Skills
 
-# - 🐍 Python
+## - 🐍 Python
 
 - Python Fundamentals
 - NumPy
@@ -23,7 +24,7 @@
 - Matplotlib
 - Seaborn
 
-# 📊 Microsoft Excel
+## 📊 Microsoft Excel
 
 - Formulas and Functions
 - Lookup Functions (VLOOKUP, XLOOKUP, INDEX-MATCH)
@@ -34,7 +35,7 @@
 - Data Cleaning
 - Interactive Dashboards
 
-# 🗄️ SQL & MySQL
+## 🗄️ SQL & MySQL
 
 - SQL Queries
 - Filtering and Sorting
@@ -47,7 +48,7 @@
 - Date and String Functions
 - Data Manipulation (INSERT, UPDATE, DELETE)
 
-# 📈 Power BI
+## 📈 Power BI
 
 - Power Query
 - Data Transformation
@@ -58,7 +59,7 @@
 - Interactive Dashboards
 - Data Visualization
 
-# 📉 Tableau
+## 📉 Tableau
 
 - Data Connection
 - Data Preparation
@@ -72,8 +73,20 @@
 
 ## 📊 E-commerce Sales Analysis Dashboard
 
-- Cleaned and transformed sales data using Excel and Power Query.
-- Created Pivot Tables and interactive charts. 
-- Built an interactive dashboard with KPI cards and slicers.
-- Analyzed sales, profit, customers, product categories, and regional performance.
-**- Tools Used: Microsoft Excel, Power Query**
+### Project Overview
+Analyzed an e-commerce sales dataset using Excel and Power Query to identify business insights and sales performance.
+### Tools Used
+Microsoft Excel
+Power Query
+###Key Features
+Data cleaning and transformation
+Pivot Tables and Pivot Charts
+Interactive dashboard with KPI cards and slicers
+Sales, profit, customer, product and return analysis
+### Dashboard Insights
+Overall sales and profit performance
+Top-performing products and categories
+Monthly sales trends
+State-wise sales performance
+Top 5 customers
+Return reason analysis
