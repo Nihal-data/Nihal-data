@@ -106,3 +106,25 @@ Analyzed an e-commerce sales dataset using Excel and Power Query to identify bus
 - Top 5 customers
 
 - Return reason analysis
+
+# 🏆 Certificates
+
+## 1. IBM – Artificial Intelligence & Machine Learning Graduate
+
+• Issued by: IBM
+
+• Issued on: June 30, 2026
+
+• View Certificate
+
+• https://drive.google.com/file/d/18UtGWckjYefjaJYSt7ALFOqFZdT-_L-B/view?usp=sharing
+
+## 2. Application of Deep Learning and Neural Networks
+
+• Issued by: TCS iON – Tata Consultancy Services
+
+• Issued on: December 10, 2025
+
+• Overall Grade: B
+
+• https://drive.google.com/file/d/1ryR0Q_qN-K7GRk_GBJl8r_creF_pN2Oi/view?usp=sharing
