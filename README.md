@@ -9,3 +9,71 @@
 - 💻 Working with Python, SQL, MySQL, Microsoft Excel, Power BI, and Tableau.
 - 📈 Created an E-commerce Sales Analysis Dashboard using Excel and Power Query.
 - 🔍 Interested in exploring data and generating meaningful insights.
+
+# 🛠️ Technical Skills
+
+# - 🐍 Python
+
+- Python Fundamentals
+- NumPy
+- Pandas
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Manipulation
+- Matplotlib
+- Seaborn
+
+# 📊 Microsoft Excel
+
+- Formulas and Functions
+- Lookup Functions (VLOOKUP, XLOOKUP, INDEX-MATCH)
+- Conditional Formatting
+- Data Validation
+- Pivot Tables and Pivot Charts
+- Power Query
+- Data Cleaning
+- Interactive Dashboards
+
+# 🗄️ SQL & MySQL
+
+- SQL Queries
+- Filtering and Sorting
+- Aggregate Functions
+- GROUP BY and HAVING
+- Joins
+- Subqueries
+- Common Table Expressions (CTEs)
+- Window Functions
+- Date and String Functions
+- Data Manipulation (INSERT, UPDATE, DELETE)
+
+# 📈 Power BI
+
+- Power Query
+- Data Transformation
+- Data Modeling
+- DAX
+- Measures and Calculated Columns
+- Relationships
+- Interactive Dashboards
+- Data Visualization
+
+# 📉 Tableau
+
+- Data Connection
+- Data Preparation
+- Charts and Graphs
+- Calculated Fields
+- Filters and Parameters
+- Interactive Dashboards
+- Data Visualization
+
+# 💼 Projects
+
+## 📊 E-commerce Sales Analysis Dashboard
+
+- Cleaned and transformed sales data using Excel and Power Query.
+- Created Pivot Tables and interactive charts. 
+- Built an interactive dashboard with KPI cards and slicers.
+- Analyzed sales, profit, customers, product categories, and regional performance.
+**- Tools Used: Microsoft Excel, Power Query**
