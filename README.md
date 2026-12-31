@@ -79,30 +79,30 @@ Analyzed an e-commerce sales dataset using Excel and Power Query to identify bus
 
 ### Tools Used
 
-Microsoft Excel
-Power Query
+- Microsoft Excel
+- Power Query
 
 
 ### Key Features
 
-Data cleaning and transformation
+- Data cleaning and transformation
 
-Pivot Tables and Pivot Charts
+- Pivot Tables and Pivot Charts
 
-Interactive dashboard with KPI cards and slicers
+- Interactive dashboard with KPI cards and slicers
 
-Sales, profit, customer, product and return analysis
+- Sales, profit, customer, product and return analysis
 
 ### Dashboard Insights
 
-Overall sales and profit performance
+- Overall sales and profit performance
 
-Top-performing products and categories
+- Top-performing products and categories
 
-Monthly sales trends
+- Monthly sales trends
 
-State-wise sales performance
+- State-wise sales performance
 
-Top 5 customers
+- Top 5 customers
 
-Return reason analysis
+- Return reason analysis
