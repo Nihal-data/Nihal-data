@@ -76,16 +76,21 @@
 ### Project Overview
 
 Analyzed an e-commerce sales dataset using Excel and Power Query to identify business insights and sales performance.
+
 ### Tools Used
 
 Microsoft Excel
 Power Query
-###Key Features
+
+### Key Features
+
 Data cleaning and transformation
 Pivot Tables and Pivot Charts
 Interactive dashboard with KPI cards and slicers
 Sales, profit, customer, product and return analysis
+
 ### Dashboard Insights
+
 Overall sales and profit performance
 Top-performing products and categories
 Monthly sales trends
